@@ -34,7 +34,10 @@ POST /parse {"filename": "content", "filename": "content", ...}
 В ответ получаем:
 
 200
+
 CORS * заголовки
+
+```
 {
    variables: {..}, 
    functions: {..},
@@ -44,3 +47,4 @@ CORS * заголовки
    enums: {..},
 
 }
+```
