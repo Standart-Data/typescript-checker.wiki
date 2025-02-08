@@ -14,9 +14,8 @@
 **Как настраивается App**
 
 - tasktype(один из наследников AbstractTask)
-- sourceurl (строка с адресом откуда грузить)
-- ui (объект UI)
-
+- ui (один из наследников AbstractUI)
+- options: object[] (настройки, в том числе .loadurl , .parseurl, validateurl)
 
 **Интерфейс App**
 
@@ -25,7 +24,7 @@
 - ui: abstractUI собственно интерфейс
 - logger: object объект для отладки (консоль, loglevel , кастомный логгер)
 
-- constructor() описан выше
+- constructor(tasktype: AbstractsTask, ui: AbstractUI, ) описан выше
 - show() // точка входа, запускается когда задача загружена 
 - load()  // загружает this.task , this.fields
 - check() // запускает выполнение задачи , запускает тесты
@@ -67,5 +66,4 @@
 - check() ->  выполняет тесты из this.tests с помощью this.validator
 - run() -> object[] запускает this.fields на сервере или клиенте
 - validate() -> object[] запускет
-
 
