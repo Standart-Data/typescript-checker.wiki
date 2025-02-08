@@ -18,6 +18,10 @@
 
 **Интерфейс App**
 
+- type: string тип задания
+- task: abstractTask собственно задача
+- ui: abstractUI собственно интерфейс
+
 - constructor() описан выше
 - show() // точка входа, запускается когда задача загружена 
 - load()  // загружает this.task , this.fields
